@@ -1,4 +1,4 @@
 Welcome to the CheetSheetsOpsFixes wiki!
 
-![](images/RamCacheAndBuffers.png)
+![](Images/RamCacheAndBuffers.png)
 
